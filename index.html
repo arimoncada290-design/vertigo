@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VÉRTIGO | Experiencia diferente</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0c0912;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #1b1129;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #39244d;
+}
+
+.logo {
+    color: #bd83ff;
+    font-size: 32px;
+    letter-spacing: 4px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #ff791f;
+}
+
+section {
+    padding: 75px 25px;
+    text-align: center;
+}
+
+.inicio {
+    min-height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background:
+    radial-gradient(circle at 80% 30%, #482064, transparent 40%),
+    linear-gradient(135deg, #180d25, #09070d);
+}
+
+.inicio h2 {
+    font-size: 48px;
+    color: #c18aff;
+    margin-bottom: 20px;
+}
+
+.inicio p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #ff791f;
+    margin-bottom: 25px;
+}
+
+.boton {
+    display: inline-block;
+    background: linear-gradient(90deg, #9b45db, #ff791f);
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.boton:hover {
+    opacity: 0.85;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1050px;
+    margin: 40px auto;
+}
+
+.tarjeta {
+    background: #21142e;
+    border: 1px solid #51346a;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.tarjeta h3 {
+    color: #c18aff;
+    margin: 20px;
+}
+
+.tarjeta p {
+    padding: 0 15px;
+    color: #d0c4da;
+    line-height: 1.6;
+}
+
+#nosotros p {
+    max-width: 750px;
+    margin: 15px auto;
+    line-height: 1.8;
+}
+
+#nosotros h3 {
+    color: #bd83ff;
+    margin-top: 30px;
+}
+
+footer {
+    background: #1b1129;
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #39244d;
+    color: #b9a8c8;
+}
+
+@media(max-width: 750px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .inicio h2 {
+        font-size: 32px;
+    }
+
+    .contenedor {
+        grid-template-columns: 1fr;
+        max-width: 350px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1 class="logo">VÉRTIGO</h1>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section class="inicio" id="inicio">
+    <h2>BIENVENIDOS A VÉRTIGO</h2>
+    <p>Una experiencia diferente te espera.</p>
+    <a href="#productos" class="boton">
+        Descubre nuestros productos
+    </a>
+</section>
+
+<section id="productos">
+    <h2>NUESTRA COLECCIÓN</h2>
+    <p>Descubre el estilo VÉRTIGO.</p>
+
+    <div class="contenedor">
+
+        <article class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600" alt="Accesorios">
+            <h3>Accesorios</h3>
+            <p>Detalles que marcan la diferencia.</p>
+            <a href="#contacto" class="boton">Consultar</a>
+        </article>
+
+        <article class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=600" alt="Bebidas">
+            <h3>Bebidas</h3>
+            <p>Conoce nuestra selección de bebidas envasadas.</p>
+            <a href="#contacto" class="boton">Consultar</a>
+        </article>
+
+        <article class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Novedades">
+            <h3>Novedades</h3>
+            <p>Descubre nuestras nuevas propuestas.</p>
+            <a href="#contacto" class="boton">Consultar</a>
+        </article>
+
+    </div>
+</section>
+
+<section id="nosotros">
+    <h2>¿QUIÉNES SOMOS?</h2>
+    <p>VÉRTIGO es una propuesta comercial que busca ofrecer productos de calidad, innovación y una experiencia diferente para sus clientes.</p>
+
+    <h3>Nuestra misión</h3>
+    <p>Ofrecer productos y atención de calidad.</p>
+
+    <h3>Nuestra visión</h3>
+    <p>Ser una marca reconocida por su innovación y servicio.</p>
+</section>
+
+<section id="contacto">
+    <h2>CONTÁCTANOS</h2>
+    <p>Estamos preparados para atenderte.</p>
+    <a href="#inicio" class="boton">Volver al inicio</a>
+</section>
+
+<footer>
+    <p>© 2026 VÉRTIGO | Todos los derechos reservados</p>
+    <p>Proyecto académico de Ariana Karely Moncada Adrianzén</p>
+</footer>
+
+</body>
+</html>
